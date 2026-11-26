@@ -53,7 +53,12 @@
         .part.rav.active { background: var(--accent); color: var(--primary); }
 
         .audio-player { background: var(--light); border: 1px solid #e9ecef; padding: 14px; border-radius: 12px; text-align: center; margin-bottom: 10px; }
-        audio { width: 100%; height: 45px; }
+        .player { display: flex; align-items: center; gap: 10px; direction: ltr; background: #f1f3f4; border-radius: 999px; padding: 8px 14px; }
+        .player.hidden { display: none; }
+        #pp { width: 38px; height: 38px; flex: none; border-radius: 50%; border: 0; background: var(--primary); color: #fff; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
+        #pp:disabled { opacity: .5; }
+        .tm { font-size: 13px; color: #444; font-variant-numeric: tabular-nums; min-width: 38px; }
+        #seek { flex: 1; min-width: 60px; accent-color: var(--primary); height: 4px; }
         #audio-status { font-size: 14px; color: #666; min-height: 1.2em; margin-top: 6px; }
         .audio-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 12px; color: #777; margin-top: 8px; flex-wrap: wrap; }
         #audio-credit { font-size: 10px; color: #aaa; }
@@ -90,7 +95,13 @@
     <div id="parts" class="parts"></div>
 
     <div id="audio-zone" class="audio-player">
-        <audio id="audio-ctrl" controls preload="none"></audio>
+        <audio id="audio-ctrl" preload="none"></audio>
+        <div id="player" class="player hidden">
+            <button id="pp" type="button" aria-label="Lecture">▶</button>
+            <span id="tcur" class="tm">0:00</span>
+            <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Position">
+            <span id="tdur" class="tm">--:--</span>
+        </div>
         <div id="audio-status"></div>
         <div class="audio-row">
             <label class="autoplay"><input type="checkbox" id="autonext" checked> <span id="ui-autonext">Enchaîner la suite</span></label>
@@ -233,14 +244,14 @@
     function loadAudio(autoplay) {
         const ctrl = document.getElementById('audio-ctrl'), status = document.getElementById('audio-status'), credit = document.getElementById('audio-credit');
         const a = audioFor(currentParasha, currentPart), tok = ++audioToken, t = T();
-        ctrl.pause(); ctrl.removeAttribute('src'); ctrl.load(); ctrl.classList.add('hidden');
+        ctrl.pause(); ctrl.removeAttribute('src'); ctrl.load(); showPlayer(false);
         credit.innerText = a.credit === 'tb' ? t.creditTB : t.creditRav;
         const show = () => {
             if (tok !== audioToken) return;
-            ctrl.preload = a.skip ? 'metadata' : 'none';
+            ctrl.preload = 'metadata';
             ctrl.src = a.skip ? `${a.url}#t=${a.skip}` : a.url;
             ctrl.dataset.skip = a.skip || 0;
-            ctrl.classList.remove('hidden'); status.innerText = '';
+            showPlayer(true); status.innerText = '';
             if (autoplay) ctrl.play().catch(() => {});
         };
         if (a.check) {
@@ -249,6 +260,33 @@
                 .catch(() => { if (tok === audioToken) status.innerText = t.audioErr; });
         } else show();
     }
+    // ----- Lecteur maison : la barre commence au début réel de la lecture (intro invisible) -----
+    const AU = document.getElementById('audio-ctrl'), PP = document.getElementById('pp'), SEEK = document.getElementById('seek');
+    const fmtT = x => { x = Math.max(0, Math.floor(x || 0)); return Math.floor(x / 60) + ':' + String(x % 60).padStart(2, '0'); };
+    const skipOf = () => +AU.dataset.skip || 0;
+    const spanOf = () => (isFinite(AU.duration) && AU.duration > skipOf()) ? AU.duration - skipOf() : 0;
+    let seeking = false;
+    function showPlayer(on) {
+        document.getElementById('player').classList.toggle('hidden', !on);
+        PP.textContent = '▶'; SEEK.value = 0;
+        document.getElementById('tcur').textContent = '0:00'; document.getElementById('tdur').textContent = '--:--';
+    }
+    function refreshPlayer() {
+        const sp = spanOf(), t = Math.max(0, AU.currentTime - skipOf());
+        document.getElementById('tdur').textContent = sp ? fmtT(sp) : '--:--';
+        if (!seeking) { document.getElementById('tcur').textContent = fmtT(t); SEEK.value = sp ? Math.round(1000 * Math.min(t, sp) / sp) : 0; }
+        PP.textContent = AU.paused ? '▶' : '❚❚';
+    }
+    PP.addEventListener('click', () => {
+        if (AU.paused) { if (AU.currentTime < skipOf()) { try { AU.currentTime = skipOf(); } catch (e) {} } AU.play().catch(() => {}); }
+        else AU.pause();
+    });
+    SEEK.addEventListener('input', () => { seeking = true; const sp = spanOf(); document.getElementById('tcur').textContent = fmtT(sp * SEEK.value / 1000); });
+    SEEK.addEventListener('change', () => { const sp = spanOf(); if (sp) { try { AU.currentTime = skipOf() + sp * SEEK.value / 1000; } catch (e) {} } seeking = false; refreshPlayer(); });
+    ['timeupdate', 'play', 'pause', 'durationchange', 'loadedmetadata'].forEach(ev => AU.addEventListener(ev, refreshPlayer));
+    // jamais avant le début de la lecture, même via le casque ou l'écran verrouillé
+    AU.addEventListener('timeupdate', () => { const sk = skipOf(); if (sk && AU.currentTime < sk - 0.3) { try { AU.currentTime = sk; } catch (e) {} } });
+
     document.getElementById('audio-ctrl').addEventListener('error', () => {
         const ctrl = document.getElementById('audio-ctrl');
         if (ctrl.getAttribute('src')) { document.getElementById('audio-status').innerText = T().audioErr; }
@@ -256,7 +294,7 @@
     // Sécurité si le navigateur ignore « #t= » : on se place au début de la lecture
     document.getElementById('audio-ctrl').addEventListener('loadedmetadata', e => {
         const c = e.target, sk = +c.dataset.skip || 0;
-        if (sk && c.currentTime < sk - 0.5) { try { c.currentTime = sk; } catch (er) {} }
+        if (Math.abs(c.currentTime - sk) > 0.5) { try { c.currentTime = sk; } catch (er) {} }
     });
     document.getElementById('audio-ctrl').addEventListener('ended', () => {
         if (document.getElementById('autonext').checked && currentPart < 8) selectPart(currentPart + 1, true);
