@@ -169,7 +169,7 @@
 
         <nav class="flex justify-between gap-2 mb-4">
             <button onclick="afficher('horaires')" class="flex-1 bg-white/20 hover:bg-white/30 text-white font-bold py-2 px-1 rounded-lg transition text-sm border border-white/10 shadow-sm"><span data-ui="nav_horaires">🕰️ Horaires</span></button>
-            <button onclick="afficher('maftir')" class="flex-1 bg-white/10 hover:bg-white/30 text-white font-bold py-2 px-1 rounded-lg transition text-sm border border-white/5 shadow-sm"><span data-ui="nav_maftir">📖 Maftir</span></button>
+            <button onclick="afficher('maftir')" class="flex-1 bg-white/10 hover:bg-white/30 text-white font-bold py-2 px-1 rounded-lg transition text-sm border border-white/5 shadow-sm"><span data-ui="nav_maftir">📖 Lectures</span></button>
             <button onclick="afficher('tehilim')" class="flex-1 bg-white/10 hover:bg-white/30 text-white font-bold py-2 px-1 rounded-lg transition text-sm border border-white/5 shadow-sm"><span data-ui="nav_tehilim">🙏 Tehilim</span></button>
         </nav>
 
@@ -278,7 +278,7 @@ const DAYS = {
     he: ["יום ראשון", "יום שני", "יום שלישי", "יום רביעי", "יום חמישי", "יום שישי", "שבת"]
 };
 const UI = {
-    fr: { install: "📲 Ajouter à l'écran d'accueil", nav_horaires: "🕰️ Horaires", nav_maftir: "📖 Maftir", nav_tehilim: "🙏 Tehilim",
+    fr: { install: "📲 Ajouter à l'écran d'accueil", nav_horaires: "🕰️ Horaires", nav_maftir: "📖 Lectures", nav_tehilim: "🙏 Tehilim",
           offline: "⚠️ Hors connexion : derniers horaires enregistrés", shabbat: "Shabbat", title_shabbat: "SHABBAT", title_semaine: "SEMAINE",
           close: "Fermer", sem_title: "Cours de la semaine", halahot: "2 Halahots", lang_btn: "עברית",
           iosInstall: "📲 Installer : 'Partager' puis 'Sur l'écran d'accueil'", ffInstall: "📲 Installer : menu ⋮ puis 'Installer'",
@@ -290,7 +290,7 @@ const UI = {
           ih_firefox: "1. Appuyez sur <b>⋮</b> (les 3 points)<br>2. Choisissez <b>« Installer »</b> ou <b>« Ajouter à l'écran d'accueil »</b>",
           ih_other: "Ouvrez le menu de votre navigateur (<b>⋮</b> ou <b>☰</b>) et choisissez <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer »</b>.<br><br>Si l'option n'existe pas, ouvrez ce site dans <b>Chrome</b>.",
           shavoua: "Shavoua Tov !", shabbatshalom: "Shabbat Shalom !", chabbat: "Chabbat", evening_and: (p, c) => `${p} soir et ${c} : ` },
-    he: { install: "📲 הוספה למסך הבית", nav_horaires: "🕰️ זמנים", nav_maftir: "📖 מפטיר", nav_tehilim: "🙏 תהילים",
+    he: { install: "📲 הוספה למסך הבית", nav_horaires: "🕰️ זמנים", nav_maftir: "📖 קריאות", nav_tehilim: "🙏 תהילים",
           offline: "⚠️ אין חיבור: מוצגים הזמנים האחרונים שנשמרו", shabbat: "שבת", title_shabbat: "שבת", title_semaine: "ימי חול",
           close: "סגירה", sem_title: "שיעורי השבוע", halahot: "2 הלכות", lang_btn: "Français",
           iosInstall: "📲 להתקנה: «שיתוף» ואז «הוסף למסך הבית»", ffInstall: "📲 להתקנה: תפריט ⋮ ואז «התקנה»",
@@ -555,7 +555,7 @@ function afficher(choix) {
     } else {
         divHoraires.style.display = 'none'; iframe.style.display = 'block';
         if (footer) footer.style.display = 'none';
-        iframe.src = (choix === 'maftir' ? "https://ohaveitsion.github.io/Jerusalem/Maftir.html" : "https://gregysite.github.io/Tehilim/") + "?lang=" + LANG;
+        iframe.src = (choix === 'maftir' ? "https://ohaveitsion.github.io/Jerusalem/Lectures.html" : "https://gregysite.github.io/Tehilim/") + "?lang=" + LANG;
     }
 }
 
