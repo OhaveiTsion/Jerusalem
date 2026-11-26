@@ -1,0 +1,650 @@
+{
+ "berechit": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Paracha_Berechit-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Paracha_Berechit-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Paracha_Berechit-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Paracha_Berechit-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Paracha_Berechit-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Paracha_Berechit-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Paracha_Berechit-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/berechit/tunisien/Haftara_berechit_tunisien__yossef-obadia.mp3"
+ },
+ "noah": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Paracha_Noah-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Paracha_Noah-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Paracha_Noah-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Paracha_Noah-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Paracha_Noah-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Paracha_Noah-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Paracha_Noah-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/noah/tunisien/Haftara_noah_tunisien__yossef-obadia.mp3"
+ },
+ "lekh-lekha": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Paracha_Lekh-Lekha-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Paracha_Lekh-Lekha-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Paracha_Lekh-Lekha-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Paracha_Lekh-Lekha-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Paracha_Lekh-Lekha-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Paracha_Lekh-Lekha-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Paracha_Lekh-Lekha-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/lekh-lekha/tunisien/Haftara_lekh-lekha_tunisien__yossef-obadia.mp3"
+ },
+ "vayera": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Paracha_Vayera-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Paracha_Vayera-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Paracha_Vayera-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Paracha_Vayera-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Paracha_Vayera-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Paracha_Vayera-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Paracha_Vayera-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/vayera/tunisien/Haftara_vayera_tunisien__yossef-obadia.mp3"
+ },
+ "haye-sarah": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Paracha_haye-sarah-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Paracha_haye-sarah-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Paracha_haye-sarah-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Paracha_haye-sarah-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Paracha_haye-sarah-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Paracha_haye-sarah-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Paracha_haye-sarah-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/haye-sarah/tunisien/Haftara_haye-sarah_tunisien__yossef-obadia.mp3"
+ },
+ "toledot": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Paracha_Toledot-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Paracha_Toledot-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Paracha_Toledot-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Paracha_Toledot-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Paracha_Toledot-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Paracha_Toledot-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Paracha_Toledot-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/toledot/tunisien/Haftara_toledot_tunisien__yossef-obadia.mp3"
+ },
+ "vayetse": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Paracha_Vayetse-1ere-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Paracha_Vayetse-2eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Paracha_Vayetse-3eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Paracha_Vayetse-4eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Paracha_Vayetse-5eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Paracha_Vayetse-6eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Paracha_Vayetse-7eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/vayetse/tunisien/Haftara_vayetse_tunisien__yossef-obadia.mp3"
+ },
+ "vayichlah": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Paracha_Vayichlah-1ere-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Paracha_Vayichlah-2eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Paracha_Vayichlah-3eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Paracha_Vayichlah-4eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Paracha_Vayichlah-5eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Paracha_Vayichlah-6eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Paracha_Vayichlah-7eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/vayichlah/tunisien/Haftara_vayichlah_tunisien__yossef-obadia.mp3"
+ },
+ "vayechev": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Paracha_Vayechev-1ere-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Paracha_Vayechev-2eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Paracha_Vayechev-3eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Paracha_Vayechev-4eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Paracha_Vayechev-5eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Paracha_Vayechev-6eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Paracha_Vayechev-7eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/vayechev/tunisien/Haftara_vayechev_tunisien__yossef-obadia.mp3"
+ },
+ "mikets": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Paracha_Mikets-1ere-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Paracha_Mikets-2eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Paracha_Mikets-3eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Paracha_Mikets-4eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Paracha_Mikets-5eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Paracha_Mikets-6eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Paracha_Mikets-7eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/mikets/tunisien/Haftara_mikets_tunisien__yossef-obadia.mp3"
+ },
+ "vayigach": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Paracha_Vayigach-1ere-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Paracha_Vayigach-2eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Paracha_Vayigach-3eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Paracha_Vayigach-4eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Paracha_Vayigach-5eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Paracha_Vayigach-6eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Paracha_Vayigach-7eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/vayigach/tunisien/Haftara_vayigach_tunisien__yossef-obadia.mp3"
+ },
+ "vayehi": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Paracha_Vayehi-1ere-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Paracha_Vayehi-2eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Paracha_Vayehi-3eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Paracha_Vayehi-4eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Paracha_Vayehi-5eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Paracha_Vayehi-6eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Paracha_Vayehi-7eme-montee_Tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/berechit-genese/vayehi/tunisien/Haftara_vayehi_tunisien__yossef-obadia.mp3"
+ },
+ "chemot": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Paracha_Chemot_1e-montee_tunisien__rabbi-yigal-cohen-solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Paracha_Chemot_2e-montee_tunisien__rabbi-yigal-cohen-solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Paracha_Chemot_3e-montee_tunisien__rabbi-yigal-cohen-solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Paracha_Chemot_4e-montee_tunisien__rabbi-yigal-cohen-solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Paracha_Chemot_5e-montee_tunisien__rabbi-yigal-cohen-solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Paracha_Chemot_6e-montee_tunisien__rabbi-yigal-cohen-solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Paracha_Chemot_7e-montee_tunisien__rabbi-yigal-cohen-solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/chemot/tunisien/Haftara_chemot_tunisien__yossef-obadia.mp3"
+ },
+ "vaera": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Paracha_Vaera-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Paracha_Vaera-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Paracha_Vaera-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Paracha_Vaera-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Paracha_Vaera-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Paracha_Vaera-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Paracha_Vaera-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/vaera/tunisien/Haftara_vaera_tunisien__yossef-obadia.mp3"
+ },
+ "bo": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Paracha_Bo-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Paracha_Bo-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Paracha_Bo-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Paracha_Bo-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Paracha_Bo-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Paracha_Bo-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Paracha_Bo-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/bo/tunisien/Haftara_bo_tunisien__yossef-obadia.mp3"
+ },
+ "bechalah": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Paracha_Bechalah-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Paracha_Bechalah-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Paracha_Bechalah-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Paracha_Bechalah-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Paracha_Bechalah-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Paracha_Bechalah-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Paracha_Bechalah-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/bechalah/tunisien/Haftara_bechalah_tunisien__yossef-obadia.mp3"
+ },
+ "yitro": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Paracha_Yitro-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Paracha_Yitro-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Paracha_Yitro-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Paracha_Yitro-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Paracha_Yitro-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Paracha_Yitro-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Paracha_Yitro-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/yitro/tunisien/Haftara_yitro_tunisien__yossef-obadia.mp3"
+ },
+ "michpatim": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Paracha_Michpatim-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Paracha_Michpatim-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Paracha_Michpatim-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Paracha_Michpatim-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Paracha_Michpatim-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Paracha_Michpatim-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Paracha_Michpatim-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/michpatim/tunisien/Haftara_michpatim_tunisien__yossef-obadia.mp3"
+ },
+ "terouma": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Paracha_Terouma-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Paracha_Terouma-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Paracha_Terouma-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Paracha_Terouma-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Paracha_Terouma-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Paracha_Terouma-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Paracha_Terouma-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/terouma/tunisien/Haftara_terouma_tunisien__yossef-obadia.mp3"
+ },
+ "tetsave": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Paracha_Tetsave-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Paracha_Tetsave-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Paracha_Tetsave-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Paracha_Tetsave-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Paracha_Tetsave-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Paracha_Tetsave-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Paracha_Tetsave-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/tetsave/tunisien/Haftara_tetsave_tunisien__yossef-obadia.mp3"
+ },
+ "ki-tissa": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Paracha_Ki-Tissa-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Paracha_Ki-Tissa-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Paracha_Ki-Tissa-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Paracha_Ki-Tissa-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Paracha_Ki-Tissa-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Paracha_Ki-Tissa-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Paracha_Ki-Tissa-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/ki-tissa/tunisien/Haftara_ki-tissa_tunisien__yossef-obadia.mp3"
+ },
+ "vayakhel": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Paracha_Vayakhel-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Paracha_Vayakhel-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Paracha_Vayakhel-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Paracha_Vayakhel-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Paracha_Vayakhel-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Paracha_Vayakhel-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Paracha_Vayakhel-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/vayakhel/tunisien/Haftara_vayakhel_tunisien__yossef-obadia.mp3"
+ },
+ "pekoude": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Paracha_Pekoude-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Paracha_Pekoude-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Paracha_Pekoude-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Paracha_Pekoude-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Paracha_Pekoude-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Paracha_Pekoude-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Paracha_Pekoude-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/chemot-exode/pekoude/tunisien/Haftara_pekoude_tunisien__yossef-obadia.mp3"
+ },
+ "vayikra": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Paracha_Vayikra-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Paracha_Vayikra-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Paracha_Vayikra-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Paracha_Vayikra-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Paracha_Vayikra-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Paracha_Vayikra-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Paracha_Vayikra-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/vayikra/tunisien/Haftara_vayikra_tunisien__yossef-obadia.mp3"
+ },
+ "tsav": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Paracha_Tsav-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Paracha_Tsav-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Paracha_Tsav-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Paracha_Tsav-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Paracha_Tsav-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Paracha_Tsav-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Paracha_Tsav-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/tsav/tunisien/Haftara_tsav_tunisien__yossef-obadia.mp3"
+ },
+ "chemini": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Paracha_Chemini-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Paracha_Chemini-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Paracha_Chemini-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Paracha_Chemini-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Paracha_Chemini-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Paracha_Chemini-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Paracha_Chemini-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/chemini/tunisien/Haftara_chemini_tunisien__yossef-obadia.mp3"
+ },
+ "tazria": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Paracha_Tazria-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Paracha_Tazria-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Paracha_Tazria-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Paracha_Tazria-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Paracha_Tazria-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Paracha_Tazria-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Paracha_Tazria-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/tazria/tunisien/Haftara_tazria_tunisien__yossef-obadia.mp3"
+ },
+ "metsora": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Paracha_Metsora-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Paracha_Metsora-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Paracha_Metsora-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Paracha_Metsora-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Paracha_Metsora-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Paracha_Metsora-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Paracha_Metsora-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/metsora/tunisien/Haftara_metsora_tunisien__yossef-obadia.mp3"
+ },
+ "ahare-mot": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Paracha_Ahare-mot-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Paracha_Ahare-mot-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Paracha_Ahare-mot-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Paracha_Ahare-mot-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Paracha_Ahare-mot-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Paracha_Ahare-mot-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Paracha_Ahare-mot-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/ahare-mot/tunisien/Haftara_ahare-mot_tunisien__yossef-obadia.mp3"
+ },
+ "kedochim": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Paracha_Kedochim-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Paracha_Kedochim-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Paracha_Kedochim-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Paracha_Kedochim-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Paracha_Kedochim-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Paracha_Kedochim-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Paracha_Kedochim-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/kedochim/tunisien/Haftara_kedochim_tunisien__yossef-obadia.mp3"
+ },
+ "emor": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Paracha_Emor-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Paracha_Emor-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Paracha_Emor-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Paracha_Emor-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Paracha_Emor-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Paracha_Emor-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Paracha_Emor-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/emor/tunisien/Haftara_emor_tunisien__yossef-obadia.mp3"
+ },
+ "behar": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Paracha_Behar-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Paracha_Behar-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Paracha_Behar-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Paracha_Behar-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Paracha_Behar-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Paracha_Behar-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Paracha_Behar-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/behar/tunisien/Haftara_behar_tunisien__yossef-obadia.mp3"
+ },
+ "behoukotai": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Paracha_Behoukotai-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Paracha_Behoukotai-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Paracha_Behoukotai-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Paracha_Behoukotai-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Paracha_Behoukotai-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Paracha_Behoukotai-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Paracha_Behoukotai-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/vayikra-levitique/behoukotai/tunisien/Haftara_behoukotai_tunisien__yossef-obadia.mp3"
+ },
+ "bamidbar": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Paracha_Bamidbar-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Paracha_Bamidbar-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Paracha_Bamidbar-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Paracha_Bamidbar-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Paracha_Bamidbar-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Paracha_Bamidbar-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Paracha_Bamidbar-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/bamidbar/tunisien/Haftara_bamidbar_tunisien__yossef-obadia.mp3"
+ },
+ "nasso": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Paracha_Nasso-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Paracha_Nasso-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Paracha_Nasso-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Paracha_Nasso-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Paracha_Nasso-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Paracha_Nasso-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Paracha_Nasso-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/nasso/tunisien/Haftara_nasso_tunisien__yossef-obadia.mp3"
+ },
+ "behaalotekha": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Paracha_Behaalotekha-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Paracha_Behaalotekha-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Paracha_Behaalotekha-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Paracha_Behaalotekha-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Paracha_Behaalotekha-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Paracha_Behaalotekha-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Paracha_Behaalotekha-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/behaalotekha/tunisien/Haftara_behaalotekha_tunisien__yossef-obadia.mp3"
+ },
+ "chelah-lekha": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Paracha_Chelah-Lekha-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Paracha_Chelah-Lekha-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Paracha_Chelah-Lekha-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Paracha_Chelah-Lekha-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Paracha_Chelah-Lekha-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Paracha_Chelah-Lekha-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Paracha_Chelah-Lekha-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/chelah-lekha/tunisien/Haftara_chelah-lekha_tunisien__yossef-obadia.mp3"
+ },
+ "korah": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Paracha_Korah-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Paracha_Korah-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Paracha_Korah-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Paracha_Korah-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Paracha_Korah-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Paracha_Korah-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Paracha_Korah-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/korah/tunisien/Haftara_korah_tunisien__yossef-obadia.mp3"
+ },
+ "houkat": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Paracha_Houkat-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Paracha_Houkat-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Paracha_Houkat-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Paracha_Houkat-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Paracha_Houkat-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Paracha_Houkat-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Paracha_Houkat-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/houkat/tunisien/Haftara_houkat_tunisien__yossef-obadia.mp3"
+ },
+ "balak": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Paracha_Balak-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Paracha_Balak-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Paracha_Balak-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Paracha_Balak-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Paracha_Balak-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Paracha_Balak-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Paracha_Balak-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/balak/tunisien/Haftara_balak_tunisien__yossef-obadia.mp3"
+ },
+ "pinhas": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Paracha_Pinhas-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Paracha_Pinhas-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Paracha_Pinhas-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Paracha_Pinhas-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Paracha_Pinhas-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Paracha_Pinhas-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Paracha_Pinhas-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/pinhas/tunisien/Haftara_pinhas_tunisien__yossef-obadia.mp3"
+ },
+ "matot": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Paracha_Matot-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Paracha_Matot-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Paracha_Matot-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Paracha_Matot-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Paracha_Matot-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Paracha_Matot-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Paracha_Matot-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/matot/tunisien/Haftara_matot_tunisien__yossef-obadia.mp3"
+ },
+ "masse": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Paracha_Masse-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Paracha_Masse-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Paracha_Masse-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Paracha_Masse-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Paracha_Masse-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Paracha_Masse-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Paracha_Masse-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/bamidbar-nombres/masse/tunisien/Haftara_masse_tunisien__yossef-obadia.mp3"
+ },
+ "devarim": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Paracha_Devarim-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Paracha_Devarim-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Paracha_Devarim-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Paracha_Devarim-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Paracha_Devarim-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Paracha_Devarim-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Paracha_Devarim-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/devarim/tunisien/Haftara_devarim_tunisien__yossef-obadia.mp3"
+ },
+ "vaethanane": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Paracha_Vaethanane-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Paracha_Vaethanane-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Paracha_Vaethanane-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Paracha_Vaethanane-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Paracha_Vaethanane-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Paracha_Vaethanane-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Paracha_Vaethanane-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/vaethanane/tunisien/Haftara_vaethanane_tunisien__yossef-obadia.mp3"
+ },
+ "ekev": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Paracha_Ekev-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Paracha_Ekev-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Paracha_Ekev-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Paracha_Ekev-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Paracha_Ekev-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Paracha_Ekev-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Paracha_Ekev-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/ekev/tunisien/Haftara_ekev_tunisien__yossef-obadia.mp3"
+ },
+ "ree": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Paracha_Ree-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Paracha_Ree-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Paracha_Ree-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Paracha_Ree-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Paracha_Ree-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Paracha_Ree-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Paracha_Ree-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/ree/tunisien/Haftara_ree_tunisien__yossef-obadia.mp3"
+ },
+ "choftim": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Paracha_Choftim-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Paracha_Choftim-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Paracha_Choftim-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Paracha_Choftim-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Paracha_Choftim-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Paracha_Choftim-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Paracha_Choftim-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/choftim/tunisien/Haftara_choftim_tunisien__yossef-obadia.mp3"
+ },
+ "ki-tetse": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Paracha_Ki-Tetse-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Paracha_Ki-Tetse-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Paracha_Ki-Tetse-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Paracha_Ki-Tetse-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Paracha_Ki-Tetse-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Paracha_Ki-Tetse-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Paracha_Ki-Tetse-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tetse/tunisien/Haftara_ki-tetse_tunisien__yossef-obadia.mp3"
+ },
+ "ki-tavo": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Paracha_Ki-Tavo-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Paracha_Ki-Tavo-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Paracha_Ki-Tavo-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Paracha_Ki-Tavo-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Paracha_Ki-Tavo-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Paracha_Ki-Tavo-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Paracha_Ki-Tavo-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/ki-tavo/tunisien/Haftara_ki-tavo_tunisien__yossef-obadia.mp3"
+ },
+ "nitsavim": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Paracha_Nitsavim-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Paracha_Nitsavim-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Paracha_Nitsavim-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Paracha_Nitsavim-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Paracha_Nitsavim-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Paracha_Nitsavim-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Paracha_Nitsavim-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/nitsavim/tunisien/Haftara_nitsavim_tunisien__yossef-obadia.mp3"
+ },
+ "vayelekh": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Paracha_Vayelekh-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Paracha_Vayelekh-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Paracha_Vayelekh-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Paracha_Vayelekh-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Paracha_Vayelekh-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Paracha_Vayelekh-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Paracha_Vayelekh-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/vayelekh/tunisien/Haftara_vayelekh_tunisien__yossef-obadia.mp3"
+ },
+ "haazinou": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Paracha_Haazinou-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Paracha_Haazinou-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Paracha_Haazinou-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Paracha_Haazinou-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Paracha_Haazinou-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Paracha_Haazinou-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Paracha_Haazinou-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/haazinou/tunisien/Haftara_haazinou_tunisien__yossef-obadia.mp3"
+ },
+ "vezot-haberakha": {
+  "aliyot": [
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Paracha_Vezot-Haberakha-1e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Paracha_Vezot-Haberakha-2e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Paracha_Vezot-Haberakha-3e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Paracha_Vezot-Haberakha-4e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Paracha_Vezot-Haberakha-5e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Paracha_Vezot-Haberakha-6e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3",
+   "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Paracha_Vezot-Haberakha-7e-montee_tunisien__Rabbi-Yigal-Cohen-Solal.mp3"
+  ],
+  "haftara": "https://download.torah-box.com/paracha/devarim-deuteronome/vezot-haberakha/tunisien/Haftara_vezot-haberakha_tunisien__yossef-obadia.mp3"
+ }
+}
