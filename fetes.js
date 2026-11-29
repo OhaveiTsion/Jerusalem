@@ -45,7 +45,7 @@
         for (let i = 0; i < 8; i++) {
             const x = i < 4 ? 34 + i * 28 : 34 + i * 28 + 36;
             const dx = (x - 150) / 116;
-            pos.push({ x, y: 60 + 10 * dx * dx });          // y du haut de la coupe
+            pos.push({ x, y: 62 });                         // les 8 lumières à la même hauteur (halakha) ; seul le chamach est plus haut
         }
         const order = pos.slice().reverse();               // 1re bougie = la plus à droite
         const y0 = pos[0].y + 17, arcY = x => { const t = (x - 30) / 240; return (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * 108 + t * t * y0; };
