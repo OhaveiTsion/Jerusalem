@@ -171,7 +171,7 @@
         const lang = (document.documentElement.lang === 'he') ? 'he' : 'fr', t = TXT[lang];
         const cap = st.night > 0 ? `${t.night(st.night)} · ${t.sameach}` : t.soon(st.startsIn);
         box.style.display = '';
-        box.innerHTML = `<div class="hk-row">${toupieSVG}${(new URLSearchParams(location.search).get('style') === 'syna' ? hanoukiaSynaSVG : hanoukiaSVG)(st.night)}${fioleSVG}</div><div class="hk-cap">${cap}</div>`;
+        box.innerHTML = `<div class="hk-row">${toupieSVG}${(new URLSearchParams(location.search).get('style') === 'doree' ? hanoukiaSVG : hanoukiaSynaSVG)(st.night)}${fioleSVG}</div><div class="hk-cap">${cap}</div>`;
     }
 
     const css = `
