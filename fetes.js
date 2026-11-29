@@ -99,7 +99,7 @@
     // coupes en vase avec collerette de feuilles et verres d'huile ; chamach plus bas, au centre (comme l'original).
     function hanoukiaSynaSVG(n) {
         const W = 300, H = 132, cy = 44;                          // cy = haut des coupes (8 lumières alignées)
-        const xs = []; for (let i = 0; i < 8; i++) xs.push(i < 4 ? 34 + i * 30 : 76 + i * 30);   // un espace au centre pour le chamach
+        const xs = []; for (let i = 0; i < 8; i++) xs.push(i < 4 ? 34 + i * 30 : 56 + i * 30);   // symétrique autour du chamach (x = 150)
         const order = xs.slice().reverse();                          // 1re lumière = la plus à droite
         const flame = (x, y, d) => `<g class="hk-flame" style="animation-delay:${d}s">
             <ellipse cx="${x}" cy="${y - 6}" rx="10" ry="12" fill="url(#syHalo)"/>
