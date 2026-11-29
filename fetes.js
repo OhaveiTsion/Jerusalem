@@ -110,8 +110,8 @@
         <circle cx="40" cy="58" r="2" fill="#fff6c2" opacity=".8"/></svg>`;
 
     const TXT = {
-        fr: { night: n => n === 8 ? 'Hanouka · 8ᵉ soir' : `Hanouka · ${n === 1 ? '1ᵉʳ' : n + 'ᵉ'} soir`, soon: d => d === 0 ? 'Hanouka commence ce soir' : d === 1 ? 'Hanouka commence demain soir' : `Hanouka commence dans ${d} jours`, sameach: 'Hanouka Saméa\'h !' },
-        he: { night: n => `חנוכה · נר ${['', 'ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שביעי', 'שמיני'][n]}`, soon: d => d === 0 ? 'חנוכה מתחיל הערב' : d === 1 ? 'חנוכה מתחיל מחר בערב' : `חנוכה מתחיל בעוד ${d} ימים`, sameach: 'חנוכה שמח!' }
+        fr: { night: n => `${n === 1 ? '1ᵉʳ' : n + 'ᵉ'} soir`, soon: d => d === 0 ? 'Hanouka commence ce soir' : d === 1 ? 'Hanouka commence demain soir' : `Hanouka commence dans ${d} jours`, sameach: 'Hanouka Saméa\'h !' },
+        he: { night: n => `נר ${['', 'ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שביעי', 'שמיני'][n]}`, soon: d => d === 0 ? 'חנוכה מתחיל הערב' : d === 1 ? 'חנוכה מתחיל מחר בערב' : `חנוכה מתחיל בעוד ${d} ימים`, sameach: 'חנוכה שמח!' }
     };
 
     function render() {
