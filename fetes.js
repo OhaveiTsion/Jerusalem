@@ -95,6 +95,55 @@
             ${sparks}${arc}${cups}${base}${shamach}${lit}
         </svg>`;
     }
+    // Variante « comme à la syna » : argent ciselé, bras en crosse qui convergent au centre,
+    // coupes en vase avec collerette de feuilles et verres d'huile ; chamach plus bas, au centre (comme l'original).
+    function hanoukiaSynaSVG(n) {
+        const W = 300, H = 132, cy = 44;                          // cy = haut des coupes (8 lumières alignées)
+        const xs = []; for (let i = 0; i < 8; i++) xs.push(i < 4 ? 34 + i * 30 : 76 + i * 30);   // un espace au centre pour le chamach
+        const order = xs.slice().reverse();                          // 1re lumière = la plus à droite
+        const flame = (x, y, d) => `<g class="hk-flame" style="animation-delay:${d}s">
+            <ellipse cx="${x}" cy="${y - 6}" rx="10" ry="12" fill="url(#syHalo)"/>
+            <path d="M${x} ${y - 13} C ${x + 5.5} ${y - 6}, ${x + 4.5} ${y}, ${x} ${y} C ${x - 4.5} ${y}, ${x - 5.5} ${y - 6}, ${x} ${y - 13} Z" fill="url(#syF)"/>
+            <ellipse cx="${x}" cy="${y - 3}" rx="1.6" ry="2.4" fill="#fffbe6"/></g>`;
+        // verre d'huile posé sur la coupe
+        const glass = (x, top, lit, d) => `<path d="M${x - 6.5} ${top} L${x + 6.5} ${top} L${x + 5.5} ${top + 13} L${x - 5.5} ${top + 13} Z" fill="rgba(230,240,255,.28)" stroke="rgba(255,255,255,.75)" stroke-width="1"/>
+            ${lit ? `<path d="M${x - 6} ${top + 5} L${x + 6} ${top + 5} L${x + 5.5} ${top + 13} L${x - 5.5} ${top + 13} Z" fill="#f2c230" opacity=".95"/>
+            <line x1="${x}" y1="${top + 5}" x2="${x}" y2="${top + 1}" stroke="#5a4320" stroke-width="1.1"/>${flame(x, top + 1, d)}` : ''}
+            <line x1="${x - 4.5}" y1="${top + 2}" x2="${x - 4}" y2="${top + 11}" stroke="rgba(255,255,255,.7)" stroke-width="1"/>`;
+        // coupe en forme de vase ciselé + collerette de feuilles
+        const cup = (x, y, k = 1) => `<path d="M${x - 8 * k} ${y} C ${x - 10 * k} ${y + 7 * k}, ${x - 4 * k} ${y + 11 * k}, ${x - 2.5 * k} ${y + 15 * k} L${x + 2.5 * k} ${y + 15 * k} C ${x + 4 * k} ${y + 11 * k}, ${x + 10 * k} ${y + 7 * k}, ${x + 8 * k} ${y} Z" fill="url(#sySil)" stroke="#6f7a8c" stroke-width=".7"/>
+            <path d="M${x - 5 * k} ${y + 4 * k} q ${2.5 * k} ${3 * k} ${5 * k} 0 q ${2.5 * k} ${-3 * k} ${5 * k} 0" stroke="#7e8899" stroke-width=".8" fill="none"/>
+            <rect x="${x - 9 * k}" y="${y - 2}" width="${18 * k}" height="3" rx="1.5" fill="#e9edf3"/>
+            <path d="M${x - 13 * k} ${y + 17 * k} q ${3 * k} ${-4 * k} ${6.5 * k} ${-1.5 * k} q ${3 * k} ${-3 * k} ${6.5 * k} 0 q ${3.5 * k} ${-3 * k} ${6.5 * k} 0 q ${3.5 * k} ${-2.5 * k} ${6.5 * k} ${1.5 * k} q ${-6 * k} ${3.5 * k} ${-13 * k} ${2.5 * k} q ${-7 * k} ${1 * k} ${-13 * k} ${-2.5 * k} Z" fill="url(#sySil)" stroke="#6f7a8c" stroke-width=".6"/>`;
+        // bras en crosse : de chaque coupe, ils descendent puis se rejoignent au centre
+        const hubY = 96;
+        const arms = xs.map(x => {
+            const sx = x < 150 ? 1 : -1, top = cy + 20;
+            return `<path d="M${x} ${top} C ${x} ${top + 22}, ${x + sx * 10} ${hubY}, ${150 - sx * 4} ${hubY - 1}" stroke="url(#sySilH)" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+                    <circle cx="${x}" cy="${top + 3}" r="2.3" fill="#e9edf3" stroke="#7e8899" stroke-width=".6"/>`;
+        }).join('');
+        let cups = '', lights = '';
+        xs.forEach(x => { cups += cup(x, cy); });
+        xs.forEach(x => { const i = order.indexOf(x); lights += glass(x, cy - 15, i < n, (i * 0.37) % 1.3); });
+        // tronc ciselé, court, et pied à volutes
+        const trunk = `<path d="M146 ${hubY - 4} h8 v6 q6 3 0 6 v4 q8 4 0 8 h-8 q-8 -4 0 -8 v-4 q-6 -3 0 -6 Z" fill="url(#sySil)" stroke="#6f7a8c" stroke-width=".7"/>
+            <path d="M150 ${hubY + 20} C 132 ${hubY + 22}, 118 ${hubY + 24}, 108 ${hubY + 32} q -4 3 2 3 C 122 ${hubY + 30}, 136 ${hubY + 28}, 150 ${hubY + 28} C 164 ${hubY + 28}, 178 ${hubY + 30}, 190 ${hubY + 35} q 6 0 2 -3 C 182 ${hubY + 24}, 168 ${hubY + 22}, 150 ${hubY + 20} Z" fill="url(#sySil)" stroke="#6f7a8c" stroke-width=".7"/>
+            <circle cx="108" cy="${hubY + 34}" r="3" fill="#e9edf3"/><circle cx="192" cy="${hubY + 34}" r="3" fill="#e9edf3"/>`;
+        // chamach : plus bas, au centre, sur le tronc (comme à la syna)
+        const sh = `${cup(150, hubY - 14, .8)}${glass(150, hubY - 29, n > 0, .5)}`;
+        const spark = (x, y, r, d) => `<path class="hk-spark" style="animation-delay:${d}s" d="M${x} ${y - r} Q ${x} ${y} ${x + r} ${y} Q ${x} ${y} ${x} ${y + r} Q ${x} ${y} ${x - r} ${y} Q ${x} ${y} ${x} ${y - r} Z" fill="#ffe58a"/>`;
+        const sparks = n > 0 ? spark(16, 30, 5, 0) + spark(286, 26, 4, .8) + spark(70, 6, 3.5, 1.6) + spark(232, 4, 3.5, .4) + spark(150, 2, 3, 1.2) : '';
+        return `<svg viewBox="0 -8 ${W} ${H + 8}" class="hk-svg" role="img" aria-label="Hanoukia">
+            <defs>
+              <linearGradient id="sySil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfcfe"/><stop offset=".45" stop-color="#cfd6e0"/><stop offset="1" stop-color="#8e98a8"/></linearGradient>
+              <linearGradient id="sySilH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe5ee"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#aab3c1"/></linearGradient>
+              <linearGradient id="sySilV" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#aab3c1"/></linearGradient>
+              <radialGradient id="syF" cx="50%" cy="75%" r="70%"><stop offset="0" stop-color="#fff6c2"/><stop offset=".5" stop-color="#ffbf3a"/><stop offset="1" stop-color="#ff7a1a"/></radialGradient>
+              <radialGradient id="syHalo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd34d" stop-opacity=".55"/><stop offset="1" stop-color="#ffd34d" stop-opacity="0"/></radialGradient>
+            </defs>
+            ${sparks}${arms}${cups}${lights}${trunk}${sh}
+        </svg>`;
+    }
     const toupieSVG = `<svg viewBox="0 0 60 84" class="hk-side hk-toupie" aria-hidden="true">
         <defs><linearGradient id="hkTp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8def"/><stop offset="1" stop-color="#2a4fc4"/></linearGradient></defs>
         <rect x="26" y="2" width="8" height="15" rx="4" fill="#f1c40f"/>
@@ -122,7 +171,7 @@
         const lang = (document.documentElement.lang === 'he') ? 'he' : 'fr', t = TXT[lang];
         const cap = st.night > 0 ? `${t.night(st.night)} · ${t.sameach}` : t.soon(st.startsIn);
         box.style.display = '';
-        box.innerHTML = `<div class="hk-row">${toupieSVG}${hanoukiaSVG(st.night)}${fioleSVG}</div><div class="hk-cap">${cap}</div>`;
+        box.innerHTML = `<div class="hk-row">${toupieSVG}${(new URLSearchParams(location.search).get('style') === 'syna' ? hanoukiaSynaSVG : hanoukiaSVG)(st.night)}${fioleSVG}</div><div class="hk-cap">${cap}</div>`;
     }
 
     const css = `
