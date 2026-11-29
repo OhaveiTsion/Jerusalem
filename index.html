@@ -276,6 +276,31 @@ const store = {
 // ================= Langue FR / HE =================
 const LANG_KEY = 'syna_lang';
 let LANG = store.get(LANG_KEY) === 'he' ? 'he' : 'fr';
+// Événements Hebcal (titres anglais) → français
+const EV_MONTHS = { "Nisan": "Nissan", "Iyyar": "Iyar", "Sivan": "Sivan", "Tamuz": "Tamouz", "Av": "Av", "Elul": "Eloul", "Tishrei": "Tichri", "Cheshvan": "Hechvan", "Kislev": "Kislev", "Tevet": "Tévet", "Sh'vat": "Chevat", "Adar": "Adar", "Adar I": "Adar I", "Adar II": "Adar II" };
+const EV_FIXED = {
+    "Shabbat Shekalim": "Chabbat Chekalim", "Shabbat Zachor": "Chabbat Zakhor", "Shabbat Parah": "Chabbat Para", "Shabbat HaChodesh": "Chabbat Hahodech",
+    "Shabbat HaGadol": "Chabbat Hagadol", "Shabbat Shuva": "Chabbat Chouva", "Shabbat Chazon": "Chabbat Hazon", "Shabbat Nachamu": "Chabbat Nahamou", "Shabbat Shirah": "Chabbat Chira",
+    "Shabbat Rosh Chodesh": "Chabbat Roch Hodech", "Shabbat Machar Chodesh": "Chabbat Ma'har Hodech",
+    "Chanukah: 8th Day": "Hanouka : 8ᵉ jour", "Tu BiShvat": "Tou Bichvat", "Purim": "Pourim", "Shushan Purim": "Pourim de Suze", "Purim Katan": "Pourim Katan", "Ta'anit Esther": "Jeûne d'Esther",
+    "Pesach Sheni": "Pessah Chéni", "Lag BaOmer": "Lag Baomer", "Yom HaShoah": "Yom Hachoa", "Yom HaZikaron": "Yom Hazikaron", "Yom HaAtzma'ut": "Yom Haatsmaout", "Yom Yerushalayim": "Yom Yerouchalayim",
+    "Shavuot": "Chavouot", "Tzom Tammuz": "Jeûne du 17 Tamouz", "Tish'a B'Av": "Ticha Beav", "Tu B'Av": "Tou Beav", "Rosh Hashana LaBehemot": "Roch Hachana des animaux",
+    "Rosh Hashana": "Roch Hachana", "Tzom Gedaliah": "Jeûne de Guedalia", "Yom Kippur": "Kippour", "Sukkot": "Souccot", "Shmini Atzeret": "Chemini Atsérèt", "Simchat Torah": "Sim'hat Torah",
+    "Asara B'Tevet": "Jeûne du 10 Tévet", "Chag HaBanot": "Hag Habanot", "Leil Selichot": "Nuit des Selihot", "Sigd": "Sigd"
+};
+const EV_ORD = n => n === 1 ? "1ʳᵉ" : n + "ᵉ";
+function evFr(t) {
+    let m;
+    if ((m = t.match(/^Chanukah: (\d+) Candles?$/))) return `${EV_ORD(+m[1])} bougie de Hanouka`;
+    if ((m = t.match(/^Rosh Chodesh (.+)$/))) return `Roch Hodech ${EV_MONTHS[m[1]] || m[1]}`;
+    if ((m = t.match(/^Mevarchim Chodesh (.+)$/))) return `Chabbat Mévarkhim : Roch Hodech ${EV_MONTHS[m[1]] || m[1]}`;
+    if (EV_FIXED[t]) return EV_FIXED[t];
+    if ((m = t.match(/^Erev (.+)$/))) return `Veille de ${evFr(m[1])}`;
+    if ((m = t.match(/^(.+?) ([IV]+)$/)) && EV_FIXED[m[1]]) return `${EV_FIXED[m[1]]} ${m[2]}`;   // Pesach I, Sukkot II...
+    if ((m = t.match(/^(Pesach|Sukkot) (.+)$/))) return `${m[1] === 'Pesach' ? 'Pessah' : 'Souccot'} ${m[2].replace(/\(CH''M\)/, '(Hol Hamoèd)').replace('Hoshana Raba', 'Hochaana Rabba')}`;
+    if (/^Pesach$/.test(t)) return 'Pessah';
+    return t.replace(/Chanukah/g, 'Hanouka').replace(/Shabbat/g, 'Chabbat').replace(/Rosh Chodesh/g, 'Roch Hodech').replace(/Rosh Hashana/g, 'Roch Hachana').replace(/Erev /g, 'Veille de ');
+}
 const DAYS = {
     fr: ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"],
     he: ["יום ראשון", "יום שני", "יום שלישי", "יום רביעי", "יום חמישי", "יום שישי", "שבת"]
@@ -292,7 +317,7 @@ const UI = {
           ih_samsung: "1. Appuyez sur <b>☰</b> (menu) en bas à droite<br>2. Choisissez <b>« Ajouter la page à »</b> puis <b>« Écran d'accueil »</b>",
           ih_firefox: "1. Appuyez sur <b>⋮</b> (les 3 points)<br>2. Choisissez <b>« Installer »</b> ou <b>« Ajouter à l'écran d'accueil »</b>",
           ih_other: "Ouvrez le menu de votre navigateur (<b>⋮</b> ou <b>☰</b>) et choisissez <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer »</b>.<br><br>Si l'option n'existe pas, ouvrez ce site dans <b>Chrome</b>.",
-          shavoua: "Shavoua Tov !", shabbatshalom: "Shabbat Shalom !", chabbat: "Chabbat", evening_and: (p, c) => `${p} soir et ${c} : ` },
+          shavoua: "Shavoua Tov !", shabbatshalom: "Shabbat Shalom !", chabbat: "Chabbat", evening_and: (p, c) => `${p} soir et ${c} : `, evening_of: d => `${d} soir : `, motsach: "Motsaé Chabbat : " },
     he: { install: "📲 הוספה למסך הבית", nav_horaires: "🕰️ זמנים", nav_maftir: "📜 קריאת התורה", nav_tehilim: "🙏 תהילים",
           offline: "⚠️ אין חיבור: מוצגים הזמנים האחרונים שנשמרו", shabbat: "שבת", title_shabbat: "שבת", title_semaine: "ימי חול",
           close: "סגירה", sem_title: "שיעורי השבוע", halahot: "2 הלכות", lang_btn: "Français",
@@ -304,7 +329,7 @@ const UI = {
           ih_samsung: "1. לחצו על <b>☰</b> (תפריט) למטה<br>2. בחרו <b>«הוספת דף אל»</b> ואז <b>«מסך הבית»</b>",
           ih_firefox: "1. לחצו על <b>⋮</b> (שלוש הנקודות)<br>2. בחרו <b>«התקנה»</b> או <b>«הוספה למסך הבית»</b>",
           ih_other: "פתחו את תפריט הדפדפן (<b>⋮</b> או <b>☰</b>) ובחרו <b>«הוספה למסך הבית»</b> או <b>«התקנה»</b>.<br><br>אם האפשרות לא קיימת, פתחו את האתר ב-<b>כרום</b>.",
-          shavoua: "שבוע טוב!", shabbatshalom: "שבת שלום!", chabbat: "שבת", evening_and: (p, c) => `${p} בערב ו${c}: ` }
+          shavoua: "שבוע טוב!", shabbatshalom: "שבת שלום!", chabbat: "שבת", evening_and: (p, c) => `${p} בערב ו${c}: `, evening_of: d => `${d} בערב: `, motsach: "מוצאי שבת: " }
 };
 const ui = k => (UI[LANG][k] !== undefined ? UI[LANG][k] : UI.fr[k]);
 const normS = t => String(t || "").replace(/[‎‏]/g, '').replace(/\s+/g, ' ').trim();
@@ -437,11 +462,17 @@ async function loadAll() {
         specialEvents = items
             .filter(i => ["holiday", "roshchodesh", "special-shabbat", "mevarchim"].includes(i.category))
             .map(i => {
-                const p = i.date.split('-');
-                const dayIdx = new Date(p[0], p[1] - 1, p[2]).getDay();
+                const p = i.date.slice(0, 10).split('-');   // les dates Hebcal peuvent contenir l'heure (bougies de Hanouka)
+                const dayIdx = new Date(+p[0], +p[1] - 1, +p[2]).getDay();
                 const cur = (dayIdx === 6) ? ui('chabbat') : daysFr[dayIdx];
                 const prev = (dayIdx === 6) ? daysFr[5] : daysFr[(dayIdx + 6) % 7];
-                const title = FMT.esc((LANG === 'he' && i.hebrew) ? i.hebrew : i.title);
+                const raw = (LANG === 'he' && i.hebrew) ? i.hebrew : evFr(i.title);
+                const title = FMT.esc(raw);
+                // Bougie de Hanouka : allumée le soir même (samedi = à la sortie de Chabbat)
+                if (/^Chanukah: \d+ Candles?$/.test(i.title)) {
+                    const when = (dayIdx === 6) ? ui('motsach') : ui('evening_of')(daysFr[dayIdx]);
+                    return `${when}<span style="font-weight:bold;">${title}</span>`;
+                }
                 return (i.category === "holiday" || i.category === "roshchodesh")
                     ? `${ui('evening_and')(prev, cur)}<span style="font-weight:bold;">${title}</span>`
                     : `<span style="font-weight:bold;">${title}</span>`;
