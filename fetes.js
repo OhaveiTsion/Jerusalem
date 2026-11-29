@@ -8,6 +8,12 @@
         return { day: +parts.find(p => p.type === 'day').value, month: parts.find(p => p.type === 'month').value };
     };
     const midday = d => new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12);
+    // Date et heure « murales » de Jérusalem
+    function jlmNow(d) {
+        const p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Jerusalem', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+            .formatToParts(d).forEach(x => p[x.type] = x.value);
+        return new Date(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute);
+    }
 
     // Date civile du 24 Kislev le plus proche (veille du 1er soir)
     function eve1(now) {
@@ -24,10 +30,13 @@
     function hanoukaState(now) {
         const q = new URLSearchParams(location.search).get('hanouka');
         if (q !== null && /^[0-8]$/.test(q)) return { night: +q, startsIn: +q ? 0 : 3, preview: true };
+        now = jlmNow(now);                                   // toujours l'heure de Jérusalem, où que soit le téléphone
         const e = eve1(now);
         if (!e) return null;
-        // Le soir commence vers 16h30 en hiver : avant, on est encore sur le soir précédent
-        const evening = (now.getHours() * 60 + now.getMinutes() >= 16 * 60 + 30) ? midday(now) : new Date(midday(now).getTime() - DAY);
+        // Heure d'allumage : tsét hakokhavim (16:46) ; vendredi avant Chabbat (15:45) ; samedi après la havdala (17:20)
+        const wd = now.getDay(), hm = now.getHours() * 60 + now.getMinutes();
+        const light = wd === 5 ? 15 * 60 + 45 : wd === 6 ? 17 * 60 + 20 : 16 * 60 + 46;
+        const evening = (hm >= light) ? midday(now) : new Date(midday(now).getTime() - DAY);
         const n = Math.round((evening - midday(e)) / DAY) + 1;     // n° du soir en cours
         if (n >= 1 && n <= 8) return { night: n };
         if (n === 9 && now.getHours() < 20) return { night: 8 };    // 8e jour
