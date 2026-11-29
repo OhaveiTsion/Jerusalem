@@ -130,10 +130,14 @@
             <path d="M150 ${hubY + 20} C 132 ${hubY + 22}, 118 ${hubY + 24}, 108 ${hubY + 32} q -4 3 2 3 C 122 ${hubY + 30}, 136 ${hubY + 28}, 150 ${hubY + 28} C 164 ${hubY + 28}, 178 ${hubY + 30}, 190 ${hubY + 35} q 6 0 2 -3 C 182 ${hubY + 24}, 168 ${hubY + 22}, 150 ${hubY + 20} Z" fill="url(#sySil)" stroke="#6f7a8c" stroke-width=".7"/>
             <circle cx="108" cy="${hubY + 34}" r="3" fill="#e9edf3"/><circle cx="192" cy="${hubY + 34}" r="3" fill="#e9edf3"/>`;
         // chamach : plus bas, au centre, sur le tronc (comme à la syna)
-        const sh = `${cup(150, hubY - 14, .8)}${glass(150, hubY - 29, n > 0, .5)}`;
+        // chamach : au centre, plus haut que les 8 lumières, sur une tige qui part du tronc
+        const shY = cy - 18;
+        const sh = `<path d="M150 ${hubY - 4} L150 ${shY + 14}" stroke="url(#sySilV)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="150" cy="${(hubY + shY) / 2 + 4}" r="3" fill="#e9edf3" stroke="#7e8899" stroke-width=".6"/>
+            ${cup(150, shY, .85)}${glass(150, shY - 15, n > 0, .5)}`;
         const spark = (x, y, r, d) => `<path class="hk-spark" style="animation-delay:${d}s" d="M${x} ${y - r} Q ${x} ${y} ${x + r} ${y} Q ${x} ${y} ${x} ${y + r} Q ${x} ${y} ${x - r} ${y} Q ${x} ${y} ${x} ${y - r} Z" fill="#ffe58a"/>`;
         const sparks = n > 0 ? spark(16, 30, 5, 0) + spark(286, 26, 4, .8) + spark(70, 6, 3.5, 1.6) + spark(232, 4, 3.5, .4) + spark(150, 2, 3, 1.2) : '';
-        return `<svg viewBox="0 -8 ${W} ${H + 8}" class="hk-svg" role="img" aria-label="Hanoukia">
+        return `<svg viewBox="0 -26 ${W} ${H + 26}" class="hk-svg" role="img" aria-label="Hanoukia">
             <defs>
               <linearGradient id="sySil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfcfe"/><stop offset=".45" stop-color="#cfd6e0"/><stop offset="1" stop-color="#8e98a8"/></linearGradient>
               <linearGradient id="sySilH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe5ee"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#aab3c1"/></linearGradient>
