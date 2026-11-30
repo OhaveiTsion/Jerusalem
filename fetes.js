@@ -163,13 +163,18 @@
         <path d="M12 17 H48 Q52 17 52 21 V42 Q52 48 47 54 L33 74 Q30 78 27 74 L13 54 Q8 48 8 42 V21 Q8 17 12 17 Z" fill="url(#hkTp)" stroke="#f1c40f" stroke-width="2.5"/>
         <path d="M14 22 Q14 20 17 20 H22" stroke="rgba(255,255,255,.6)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
         <text x="30" y="44" text-anchor="middle" font-size="21" font-weight="800" fill="#ffe27a" font-family="Arial, sans-serif">נ</text></svg>`;
+    // Fiole d'huile (פך השמן) : petite cruche en terre cuite, anse, bouchon, sceau du Cohen Gadol, goutte d'huile dorée
     const fioleSVG = `<svg viewBox="0 0 60 84" class="hk-side hk-fiole" aria-hidden="true">
-        <defs><linearGradient id="hkFl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8def"/><stop offset="1" stop-color="#2a4fc4"/></linearGradient></defs>
-        <rect x="21" y="5" width="18" height="7" rx="3.5" fill="#f1c40f"/>
-        <path d="M24 12 H36 V22 Q52 30 51 50 Q50 72 30 72 Q10 72 9 50 Q8 30 24 22 Z" fill="url(#hkFl)" stroke="#f1c40f" stroke-width="2.5"/>
-        <path d="M12 48 Q30 42 48 48 Q48 68 30 68 Q12 68 12 48 Z" fill="#f1c40f" opacity=".9"/>
-        <path d="M17 34 Q20 28 26 26" stroke="rgba(255,255,255,.65)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <circle cx="40" cy="58" r="2" fill="#fff6c2" opacity=".8"/></svg>`;
+        <defs><linearGradient id="hkFl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e2a46a"/><stop offset=".45" stop-color="#c97a3d"/><stop offset="1" stop-color="#8f4f22"/></linearGradient></defs>
+        <path d="M37 26 C 50 26, 52 40, 41 44" stroke="#a9622d" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <rect x="23" y="6" width="14" height="6" rx="2" fill="#7a4a24"/>
+        <path d="M22 12 H38 Q36 16 35 22 Q48 28 48 46 Q48 66 30 70 Q12 66 12 46 Q12 28 25 22 Q24 16 22 12 Z" fill="url(#hkFl)" stroke="#f1c40f" stroke-width="2"/>
+        <path d="M14 40 Q30 46 46 40" stroke="#8f4f22" stroke-width="1.3" fill="none" opacity=".7"/>
+        <path d="M13.5 52 Q30 58 46.5 52" stroke="#8f4f22" stroke-width="1.3" fill="none" opacity=".7"/>
+        <circle cx="30" cy="31" r="5" fill="#f1c40f" stroke="#b8860b" stroke-width="1"/><circle cx="30" cy="31" r="2.2" fill="none" stroke="#8a6508" stroke-width="1"/>
+        <path d="M18 30 Q20 25 25 24" stroke="rgba(255,255,255,.5)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <path d="M37 12 Q42 14 41 19 Q40 23 38 19 Q37 16 37 12 Z" fill="#f1c40f"/>
+        <ellipse cx="30" cy="72" rx="13" ry="2.5" fill="rgba(0,0,0,.18)"/></svg>`;
 
     const TXT = {
         fr: { night: n => `${n === 1 ? '1ᵉʳ' : n + 'ᵉ'} soir`, soon: d => d === 0 ? 'Hanouka commence ce soir' : d === 1 ? 'Hanouka commence demain soir' : `Hanouka commence dans ${d} jours`, sameach: 'Hanouka Saméa\'h !' },
