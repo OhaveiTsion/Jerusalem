@@ -163,19 +163,19 @@
         <path d="M12 17 H48 Q52 17 52 21 V42 Q52 48 47 54 L33 74 Q30 78 27 74 L13 54 Q8 48 8 42 V21 Q8 17 12 17 Z" fill="url(#hkTp)" stroke="#f1c40f" stroke-width="2.5"/>
         <path d="M14 22 Q14 20 17 20 H22" stroke="rgba(255,255,255,.6)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
         <text x="30" y="44" text-anchor="middle" font-size="21" font-weight="800" fill="#ffe27a" font-family="Arial, sans-serif">נ</text></svg>`;
-    // Fiole d'huile : cruche en métal argenté martelé (corps en poire, long col évasé, bouchon à bouton, cordelette nouée, anse, frise gravée avec une petite ménora)
+    // Fiole d'huile : cruche en métal dorée martelée (corps en poire, long col évasé, bouchon à bouton, cordelette nouée, anse, frise gravée avec une petite ménora)
     const fioleSVG = `<svg viewBox="0 0 60 84" class="hk-side hk-fiole" aria-hidden="true">
-        <defs><linearGradient id="hkFl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3b2"/><stop offset=".3" stop-color="#f4f6fa"/><stop offset=".6" stop-color="#d3d9e2"/><stop offset="1" stop-color="#7d8796"/></linearGradient></defs>
-        <path d="M34.5 19 C 46 17, 50 24, 47 34 C 45 41, 43 44, 42 47" stroke="#a7b0be" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-        <path d="M23 13 H37 L35 17 Q34.5 19 34.5 22 V31 C 35 38, 48 44, 48 58 C 48 69, 41 74, 30 74 C 19 74, 12 69, 12 58 C 12 44, 25 38, 25.5 31 V22 Q25.5 19 25 17 Z" fill="url(#hkFl)" stroke="#6f7a8c" stroke-width="1" stroke-linejoin="round"/>
-        <path d="M23 74 L21.5 78.5 H38.5 L37 74 Z" fill="url(#hkFl)" stroke="#6f7a8c" stroke-width=".8"/>
-        <path d="M25.5 13 L26.5 8 H33.5 L34.5 13 Z" fill="url(#hkFl)" stroke="#6f7a8c" stroke-width=".8"/>
-        <circle cx="30" cy="6" r="2.3" fill="#e9edf3" stroke="#6f7a8c" stroke-width=".8"/>
-        <path d="M25.3 25 Q30 27 34.7 25" stroke="#d9c7a0" stroke-width="1.9" fill="none"/>
-        <path d="M34.7 25 q3 .5 2.4 3.4 q-1.6 2 -2.8 -.6 M35 26 q-.5 3 1 5" stroke="#d9c7a0" stroke-width="1.4" fill="none"/>
-        <path d="M17 49 Q30 44.5 43 49" stroke="#7e8899" stroke-width=".9" fill="none"/>
-        <path d="M14 66 Q30 70.5 46 66" stroke="#7e8899" stroke-width=".9" fill="none"/>
-        <g stroke="#6f7a8c" stroke-width=".85" fill="none" stroke-linecap="round"><path d="M30 54 V62 M26.5 62 H33.5"/><path d="M24 54 Q24 59 30 59 Q36 59 36 54"/><path d="M26 54 Q26 57.5 30 57.5 Q34 57.5 34 54"/><path d="M28 54 Q28 56 30 56 Q32 56 32 54"/></g><circle cx="19" cy="52" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="41" cy="52" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="16" cy="60" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="44" cy="60" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="18" cy="68" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="42" cy="68" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="24" cy="47" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="36" cy="47" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="30" cy="72" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="25" cy="70" r=".65" fill="#8e98a8" opacity=".55"/><circle cx="35" cy="70" r=".65" fill="#8e98a8" opacity=".55"/>
+        <defs><linearGradient id="hkFl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8860b"/><stop offset=".3" stop-color="#fff1a8"/><stop offset=".6" stop-color="#f1c40f"/><stop offset="1" stop-color="#9a6f00"/></linearGradient></defs>
+        <path d="M34.5 19 C 46 17, 50 24, 47 34 C 45 41, 43 44, 42 47" stroke="#d9a916" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <path d="M23 13 H37 L35 17 Q34.5 19 34.5 22 V31 C 35 38, 48 44, 48 58 C 48 69, 41 74, 30 74 C 19 74, 12 69, 12 58 C 12 44, 25 38, 25.5 31 V22 Q25.5 19 25 17 Z" fill="url(#hkFl)" stroke="#8a6508" stroke-width="1" stroke-linejoin="round"/>
+        <path d="M23 74 L21.5 78.5 H38.5 L37 74 Z" fill="url(#hkFl)" stroke="#8a6508" stroke-width=".8"/>
+        <path d="M25.5 13 L26.5 8 H33.5 L34.5 13 Z" fill="url(#hkFl)" stroke="#8a6508" stroke-width=".8"/>
+        <circle cx="30" cy="6" r="2.3" fill="#ffe58a" stroke="#8a6508" stroke-width=".8"/>
+        <path d="M25.3 25 Q30 27 34.7 25" stroke="#f6efe0" stroke-width="1.9" fill="none"/>
+        <path d="M34.7 25 q3 .5 2.4 3.4 q-1.6 2 -2.8 -.6 M35 26 q-.5 3 1 5" stroke="#f6efe0" stroke-width="1.4" fill="none"/>
+        <path d="M17 49 Q30 44.5 43 49" stroke="#9a7410" stroke-width=".9" fill="none"/>
+        <path d="M14 66 Q30 70.5 46 66" stroke="#9a7410" stroke-width=".9" fill="none"/>
+        <g stroke="#8a6508" stroke-width=".85" fill="none" stroke-linecap="round"><path d="M30 54 V62 M26.5 62 H33.5"/><path d="M24 54 Q24 59 30 59 Q36 59 36 54"/><path d="M26 54 Q26 57.5 30 57.5 Q34 57.5 34 54"/><path d="M28 54 Q28 56 30 56 Q32 56 32 54"/></g><circle cx="19" cy="52" r=".65" fill="#a8820c" opacity=".55"/><circle cx="41" cy="52" r=".65" fill="#a8820c" opacity=".55"/><circle cx="16" cy="60" r=".65" fill="#a8820c" opacity=".55"/><circle cx="44" cy="60" r=".65" fill="#a8820c" opacity=".55"/><circle cx="18" cy="68" r=".65" fill="#a8820c" opacity=".55"/><circle cx="42" cy="68" r=".65" fill="#a8820c" opacity=".55"/><circle cx="24" cy="47" r=".65" fill="#a8820c" opacity=".55"/><circle cx="36" cy="47" r=".65" fill="#a8820c" opacity=".55"/><circle cx="30" cy="72" r=".65" fill="#a8820c" opacity=".55"/><circle cx="25" cy="70" r=".65" fill="#a8820c" opacity=".55"/><circle cx="35" cy="70" r=".65" fill="#a8820c" opacity=".55"/>
         <path d="M17 50 Q19.5 43 25 39.5" stroke="rgba(255,255,255,.95)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
 
     const TXT = {
