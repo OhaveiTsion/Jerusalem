@@ -462,7 +462,13 @@ async function loadAll() {
         const daysFr = DAYS[LANG];
         specialEvents = items
             .filter(i => ["holiday", "roshchodesh", "special-shabbat", "mevarchim"].includes(i.category))
-            .filter(i => !/^Chanukah: [2-8] Candles$/.test(i.title))   // seule la 1re bougie est annoncée, la suite va de soi
+            // Hanouka : une seule ligne, la bougie du soir (la prochaine à allumer, date de Jérusalem)
+            .filter((i, _, all) => {
+                if (!/^Chanukah: \d+ Candles?$/.test(i.title)) return true;
+                const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jerusalem' }).format(new Date());
+                const next = all.filter(x => /^Chanukah: \d+ Candles?$/.test(x.title) && x.date.slice(0, 10) >= today)[0];
+                return next === i;
+            })
             .map(i => {
                 const p = i.date.slice(0, 10).split('-');   // les dates Hebcal peuvent contenir l'heure (bougies de Hanouka)
                 const dayIdx = new Date(+p[0], +p[1] - 1, +p[2]).getDay();
