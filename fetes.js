@@ -59,11 +59,11 @@
         const order = pos.slice().reverse();               // 1re bougie = la plus à droite
         const y0 = pos[0].y + 17, arcY = x => { const t = (x - 30) / 240; return (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * 108 + t * t * y0; };
         const flame = (x, y, delay, big) => {
-            const h = big ? 15 : 13, w = big ? 5.5 : 5;
-            return `<g class="hk-flame" style="animation-delay:${delay}s">
-                <ellipse cx="${x}" cy="${y - h / 2}" rx="${w * 2.2}" ry="${h * 0.9}" fill="url(#hkHalo)"/>
-                <path d="M${x} ${y - h} C ${x + w + 1} ${y - h / 2}, ${x + w} ${y}, ${x} ${y} C ${x - w} ${y}, ${x - w - 1} ${y - h / 2}, ${x} ${y - h} Z" fill="url(#hkF)"/>
-                <ellipse cx="${x}" cy="${y - 3.5}" rx="1.8" ry="2.6" fill="#fffbe6"/></g>`;
+            const h = big ? 20 : 17, w = big ? 5.5 : 5;
+            return `<g class="hk-flame" style="animation-delay:-${delay}s">
+                <ellipse class="hk-halo" cx="${x}" cy="${y - h / 2}" rx="${w * 2.2}" ry="${h * 0.9}" fill="url(#hkHalo)"/>
+                <g class="hk-tongue"><path d="M${x} ${y - h} C ${x + w + 1} ${y - h / 2}, ${x + w} ${y}, ${x} ${y} C ${x - w} ${y}, ${x - w - 1} ${y - h / 2}, ${x} ${y - h} Z" fill="url(#hkF)"/>
+                <ellipse class="hk-core" cx="${x}" cy="${y - 3.5}" rx="1.8" ry="2.6" fill="#fffbe6"/></g></g>`;
         };
         const candle = (x, top, bottom, color, i) => {
             const w = 7, stripes = [];
@@ -93,7 +93,7 @@
             <g transform="translate(150 113) scale(.55)" fill="none" stroke="#0f34a1" stroke-width="2.4" stroke-linejoin="round">
               <path d="M0 -9 L7.8 4.5 L-7.8 4.5 Z"/><path d="M0 9 L7.8 -4.5 L-7.8 -4.5 Z"/></g>`;
         // petites étincelles qui scintillent (seulement quand c'est allumé)
-        const spark = (x, y, r, d) => `<path class="hk-spark" style="animation-delay:${d}s" d="M${x} ${y - r} Q ${x} ${y} ${x + r} ${y} Q ${x} ${y} ${x} ${y + r} Q ${x} ${y} ${x - r} ${y} Q ${x} ${y} ${x} ${y - r} Z" fill="#ffe58a"/>`;
+        const spark = (x, y, r, d) => `<path class="hk-spark" style="animation-delay:-${d}s" d="M${x} ${y - r} Q ${x} ${y} ${x + r} ${y} Q ${x} ${y} ${x} ${y + r} Q ${x} ${y} ${x - r} ${y} Q ${x} ${y} ${x} ${y - r} Z" fill="#ffe58a"/>`;
         const sparks = n > 0 ? spark(18, 26, 5, 0) + spark(282, 22, 4, .8) + spark(62, 10, 3.5, 1.6) + spark(240, 8, 3.5, .4) + spark(110, 4, 3, 1.2) + spark(196, 30, 3, 2) : '';
         return `<svg viewBox="0 -14 ${W} ${H + 14}" class="hk-svg" role="img" aria-label="Hanoukia">
             <defs>
@@ -110,10 +110,10 @@
         const W = 300, H = 132, cy = 44;                          // cy = haut des coupes (8 lumières alignées)
         const xs = []; for (let i = 0; i < 8; i++) xs.push(i < 4 ? 34 + i * 30 : 56 + i * 30);   // symétrique autour du chamach (x = 150)
         const order = xs.slice().reverse();                          // 1re lumière = la plus à droite
-        const flame = (x, y, d) => `<g class="hk-flame" style="animation-delay:${d}s">
-            <ellipse cx="${x}" cy="${y - 6}" rx="10" ry="12" fill="url(#syHalo)"/>
-            <path d="M${x} ${y - 13} C ${x + 5.5} ${y - 6}, ${x + 4.5} ${y}, ${x} ${y} C ${x - 4.5} ${y}, ${x - 5.5} ${y - 6}, ${x} ${y - 13} Z" fill="url(#syF)"/>
-            <ellipse cx="${x}" cy="${y - 3}" rx="1.6" ry="2.4" fill="#fffbe6"/></g>`;
+        const flame = (x, y, d) => `<g class="hk-flame" style="animation-delay:-${d}s">
+            <ellipse class="hk-halo" cx="${x}" cy="${y - 8}" rx="10" ry="15" fill="url(#syHalo)"/>
+            <g class="hk-tongue"><path d="M${x} ${y - 18} C ${x + 5.5} ${y - 8}, ${x + 4.5} ${y}, ${x} ${y} C ${x - 4.5} ${y}, ${x - 5.5} ${y - 8}, ${x} ${y - 18} Z" fill="url(#syF)"/>
+            <ellipse class="hk-core" cx="${x}" cy="${y - 3}" rx="1.6" ry="2.4" fill="#fffbe6"/></g></g>`;
         // verre d'huile posé sur la coupe
         const glass = (x, top, lit, d) => `<path d="M${x - 6.5} ${top} L${x + 6.5} ${top} L${x + 5.5} ${top + 13} L${x - 5.5} ${top + 13} Z" fill="rgba(230,240,255,.28)" stroke="rgba(255,255,255,.75)" stroke-width="1"/>
             ${lit ? `<path d="M${x - 6} ${top + 5} L${x + 6} ${top + 5} L${x + 5.5} ${top + 13} L${x - 5.5} ${top + 13} Z" fill="#f2c230" opacity=".95"/>
@@ -144,7 +144,7 @@
         const sh = `<path d="M150 ${hubY - 4} L150 ${shY + 14}" stroke="url(#sySilV)" stroke-width="4" stroke-linecap="round"/>
             <circle cx="150" cy="${(hubY + shY) / 2 + 4}" r="3" fill="#e9edf3" stroke="#7e8899" stroke-width=".6"/>
             ${cup(150, shY, .85)}${glass(150, shY - 15, n > 0, .5)}`;
-        const spark = (x, y, r, d) => `<path class="hk-spark" style="animation-delay:${d}s" d="M${x} ${y - r} Q ${x} ${y} ${x + r} ${y} Q ${x} ${y} ${x} ${y + r} Q ${x} ${y} ${x - r} ${y} Q ${x} ${y} ${x} ${y - r} Z" fill="#ffe58a"/>`;
+        const spark = (x, y, r, d) => `<path class="hk-spark" style="animation-delay:-${d}s" d="M${x} ${y - r} Q ${x} ${y} ${x + r} ${y} Q ${x} ${y} ${x} ${y + r} Q ${x} ${y} ${x - r} ${y} Q ${x} ${y} ${x} ${y - r} Z" fill="#ffe58a"/>`;
         const sparks = n > 0 ? spark(16, 30, 5, 0) + spark(286, 26, 4, .8) + spark(70, 6, 3.5, 1.6) + spark(232, 4, 3.5, .4) + spark(150, 2, 3, 1.2) : '';
         return `<svg viewBox="0 -26 ${W} ${H + 26}" class="hk-svg" role="img" aria-label="Hanoukia">
             <defs>
@@ -202,13 +202,18 @@
         #fete-deco .hk-toupie { transform: rotate(-12deg); }
         #fete-deco .hk-fiole { transform: rotate(8deg); }
         #fete-deco .hk-cap { color: #f1c40f; font-weight: 800; font-size: 13px; letter-spacing: .3px; margin-top: 2px; }
-        #fete-deco .hk-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: hkFlick 1.4s ease-in-out infinite alternate; }
-        @keyframes hkFlick { 0% { transform: scale(1, 1) rotate(-2deg); opacity: .95 } 50% { transform: scale(.92, 1.08) rotate(2deg); opacity: 1 } 100% { transform: scale(1.04, .95) rotate(-1deg); opacity: .9 } }
+        #fete-deco .hk-flame > * { transform-box: fill-box; transform-origin: 50% 100%; }
+        #fete-deco .hk-tongue { animation: hkDance 1.9s ease-in-out infinite; animation-delay: inherit; }
+        #fete-deco .hk-halo { transform-origin: 50% 60%; animation: hkGlow 2.6s ease-in-out infinite alternate; animation-delay: inherit; }
+        #fete-deco .hk-core { transform-box: fill-box; transform-origin: 50% 50%; animation: hkCore 1.2s ease-in-out infinite alternate; animation-delay: inherit; }
+        @keyframes hkDance { 0% { transform: rotate(-4deg) scale(1, 1) } 18% { transform: rotate(4deg) scale(.9, 1.22) } 36% { transform: rotate(-2deg) scale(1.06, .9) } 55% { transform: rotate(5deg) scale(.9, 1.28) } 72% { transform: rotate(-5deg) scale(1.02, .97) } 88% { transform: rotate(2deg) scale(.94, 1.16) } 100% { transform: rotate(-4deg) scale(1, 1) } }
+        @keyframes hkGlow { 0% { transform: scale(.85); opacity: .55 } 40% { transform: scale(1.1); opacity: 1 } 70% { transform: scale(.95); opacity: .75 } 100% { transform: scale(1.18); opacity: .95 } }
+        @keyframes hkCore { 0% { opacity: .7; transform: scale(.85, .9) } 100% { opacity: 1; transform: scale(1.1, 1.15) } }
         #fete-deco .hk-spark { transform-box: fill-box; transform-origin: center; animation: hkTw 2.4s ease-in-out infinite; }
         @keyframes hkTw { 0%, 100% { transform: scale(.4); opacity: .2 } 50% { transform: scale(1); opacity: 1 } }
         #fete-deco .hk-toupie { animation: hkSpin 3.5s ease-in-out infinite alternate; }
         @keyframes hkSpin { 0% { transform: rotate(-14deg) } 100% { transform: rotate(-4deg) } }
-        @media (prefers-reduced-motion: reduce) { #fete-deco .hk-flame, #fete-deco .hk-spark, #fete-deco .hk-toupie { animation: none; } }`;
+        @media (prefers-reduced-motion: reduce) { #fete-deco .hk-tongue, #fete-deco .hk-halo, #fete-deco .hk-core, #fete-deco .hk-spark, #fete-deco .hk-toupie { animation: none; } }`;
     const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
     window.FETES = { render, hanoukaState };
