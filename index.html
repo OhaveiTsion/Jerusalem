@@ -150,6 +150,17 @@
         #tabs { gap: 6px !important; }
         #tabs > button { flex: 1 1 auto !important; white-space: nowrap; padding-left: 6px !important; padding-right: 6px !important; font-size: min(14px, 3.35vw) !important; }
     </style>
+<!-- Statistiques de visite (Umami, sans cookies). Ouvrir une fois le site avec ?nostats=1 sur un appareil pour ne plus le compter (?nostats=0 pour annuler). -->
+<script>
+    (function () {
+        try {
+            var q = new URLSearchParams(location.search).get('nostats');
+            if (q === '1') localStorage.setItem('umami.disabled', '1');
+            if (q === '0') localStorage.removeItem('umami.disabled');
+        } catch (e) { }
+    })();
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="ceccd346-088a-4545-85d9-ed3a47144b97" data-domains="ohaveitsion.github.io"></script>
 </head>
 <body>
 
