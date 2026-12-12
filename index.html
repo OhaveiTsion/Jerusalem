@@ -420,8 +420,11 @@ function applyLang() {
         }
     } catch (e) {}
 }
+// Statistiques : envoie un événement à Umami (sans effet si Umami est bloqué ou désactivé)
+function stat(nom, infos) { try { if (window.umami && typeof umami.track === 'function') umami.track(nom, infos); } catch (e) {} }
 function toggleLang() {
     LANG = LANG === 'he' ? 'fr' : 'he';
+    stat(LANG === 'he' ? 'Passage en hébreu' : 'Passage en français');
     store.set(LANG_KEY, LANG);
     applyLang();
     try { const fr = document.getElementById('cadre-externe'); if (fr && fr.contentWindow && fr.style.display !== 'none') fr.contentWindow.postMessage({ type: 'syna-lang', lang: LANG }, '*'); } catch (e) {}
@@ -441,7 +444,7 @@ function formatMaj(iso) {
     return "Mis à jour : " + d.toLocaleString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 }
 
-function openHalahot() { document.querySelectorAll('#halahot-ov [data-ui]').forEach(el => { el.innerHTML = ui(el.dataset.ui); }); document.getElementById('halahot-ov').classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('halahot-body').scrollTop = 0; }
+function openHalahot() { stat('Halahots ouvertes', { langue: LANG === 'he' ? 'hébreu' : 'français' }); document.querySelectorAll('#halahot-ov [data-ui]').forEach(el => { el.innerHTML = ui(el.dataset.ui); }); document.getElementById('halahot-ov').classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('halahot-body').scrollTop = 0; }
 function closeHalahot() { document.getElementById('halahot-ov').classList.remove('open'); document.body.style.overflow = ''; }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeHalahot(); });
 
@@ -598,6 +601,7 @@ loadAll().then(fitScreen).catch(() => document.body.classList.add('loaded'));
 setInterval(() => loadAll().then(fitScreen).catch(() => {}), 300000);
 
 function afficher(choix) {
+    if (choix === 'maftir') stat('Onglet Kriat haTorah'); else if (choix === 'tehilim') stat('Onglet Tehilim');
     const divHoraires = document.getElementById('contenu-horaires');
     const iframe = document.getElementById('cadre-externe');
     const footer = document.getElementById('footer-site');
