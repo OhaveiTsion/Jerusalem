@@ -39,7 +39,7 @@
         const evening = (hm >= light) ? midday(now) : new Date(midday(now).getTime() - DAY);
         const n = Math.round((evening - midday(e)) / DAY) + 1;     // n° du soir en cours
         if (n >= 1 && n <= 8) return { night: n };
-        if (n === 9 && now.getHours() < 20) return { night: 8 };    // 8e jour
+        if (n === 9 && hm >= light && now.getHours() < 20) return { night: 8 };    // soir de la fin du 8e jour, jusqu'à 20:00 (pas le lendemain matin)
         const startsIn = Math.round((midday(e) - midday(now)) / DAY);
         if (startsIn >= 0 && startsIn <= 7) return { night: 0, startsIn };
         return null;
