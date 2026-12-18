@@ -136,6 +136,9 @@
         .annonce-titre-style { text-align: start !important; }
     #halahot-body { text-align: start !important; }
     html[dir="rtl"] #halahot-btn { right: auto; left: 2px; }
+    /* Pastille rouge « 1 » tant que les nouvelles Halahots n'ont pas été ouvertes sur cet appareil */
+    #halahot-btn .hl-new { position: absolute; top: -8px; right: -8px; min-width: 17px; height: 17px; padding: 0 4px; box-sizing: border-box; border-radius: 999px; background: #e0242f; color: #fff; border: 1.5px solid #fff; font-size: 10px; font-weight: 800; line-height: 14px; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.4); letter-spacing: 0; }
+    html[dir="rtl"] #halahot-btn .hl-new { right: auto; left: -8px; }
     .shiour-item > span:last-child { text-align: end !important; }
     #footer-site { text-align: start !important; }
     html[lang="he"] * { letter-spacing: normal !important; }
@@ -444,7 +447,7 @@ function formatMaj(iso) {
     return "Mis à jour : " + d.toLocaleString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 }
 
-function openHalahot() { stat('Halahots ouvertes', { langue: LANG === 'he' ? 'hébreu' : 'français' }); document.querySelectorAll('#halahot-ov [data-ui]').forEach(el => { el.innerHTML = ui(el.dataset.ui); }); document.getElementById('halahot-ov').classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('halahot-body').scrollTop = 0; }
+function openHalahot() { if (window.HL_SIG) { store.set('syna_hl_lu', window.HL_SIG); document.querySelectorAll('#halahot-btn .hl-new').forEach(b => b.remove()); } stat('Halahots ouvertes', { langue: LANG === 'he' ? 'hébreu' : 'français' }); document.querySelectorAll('#halahot-ov [data-ui]').forEach(el => { el.innerHTML = ui(el.dataset.ui); }); document.getElementById('halahot-ov').classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('halahot-body').scrollTop = 0; }
 function closeHalahot() { document.getElementById('halahot-ov').classList.remove('open'); document.body.style.overflow = ''; }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeHalahot(); });
 
@@ -552,7 +555,10 @@ async function loadAll() {
     if (hlTxt) {
         const hh = HE_OVERRIDE.halahot || {};
         const t = trText((hl.intitule || "").trim() || "2 Halahots", hh.intitule);
-        hb.innerHTML = FMT.toHtml(t);
+        // Signature du texte : quand le Rav publie de nouvelles Halahots, elle change et la pastille réapparaît
+        let sig = 0; for (const c of (hl.texte || '')) sig = (sig * 31 + c.codePointAt(0)) | 0;
+        window.HL_SIG = String(sig);
+        hb.innerHTML = FMT.toHtml(t) + (store.get('syna_hl_lu') === window.HL_SIG ? '' : '<span class="hl-new" aria-label="Nouveau">1</span>');
         document.getElementById('halahot-title').innerHTML = FMT.toHtml(t);
         const bodyTxt = trHalahot(hl.texte, hh.texte);
         document.getElementById('halahot-body').innerHTML = (LANG === 'he' ? FMT.toHtml(bodyTxt) : FMT.toHtml(bodyTxt).replace(/\([^()<>]*[\u0590-\u05FF][^()<>]*\)/g, m => '<bdi dir="rtl" style="white-space:nowrap">' + m.replace(/\(\s+/, '(').replace(/\s+\)/, ')') + '</bdi>'));
