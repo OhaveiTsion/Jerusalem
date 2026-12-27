@@ -483,6 +483,8 @@ async function loadAll() {
         const daysFr = DAYS[LANG];
         specialEvents = items
             .filter(i => ["holiday", "roshchodesh", "special-shabbat", "mevarchim"].includes(i.category))
+            // Journées civiles israéliennes (Journée de la langue hébraïque, Jour de Ben Gourion…) : on ne garde que les 4 grands jours nationaux
+            .filter(i => i.subcat !== 'modern' || ["Yom HaShoah", "Yom HaZikaron", "Yom HaAtzma'ut", "Yom Yerushalayim"].includes(i.title))
             // Hanouka : une seule ligne, la bougie du soir (la prochaine à allumer, date de Jérusalem)
             .filter((i, _, all) => {
                 if (!/^Chanukah: \d+ Candles?$/.test(i.title)) return true;
