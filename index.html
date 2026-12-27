@@ -144,6 +144,10 @@
     html[lang="he"] * { letter-spacing: normal !important; }
     html[lang="he"] .jour-badge, html[lang="he"] .sub-title, html[lang="he"] #halahot-title { text-transform: none; }
     .nw { white-space: nowrap; }
+    /* Date du Chabbat des horaires affichés, et avertissement s'ils datent de la semaine précédente */
+    #shabbat-date { font-size: 0.72rem; font-weight: 600; text-transform: none; letter-spacing: 0; opacity: 0.75; margin-top: 2px; }
+    #shabbat-date:empty { display: none; }
+    #stale-note { font-size: 0.68rem; font-weight: 700; text-transform: none; letter-spacing: 0; color: #fbbf24; margin-top: 3px; line-height: 1.2; }
     #maj-line { font-size: 0.7rem; opacity: 0.55; text-align: right; margin: 0 0 0 auto; order: 2; }
     #footer-site { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; text-align: left; }
     #footer-site p.italic { order: 1; margin: 0 !important; white-space: nowrap; }
@@ -214,7 +218,7 @@
 
             <div class="section-card has-hl">
                 <button id="halahot-btn" type="button" aria-haspopup="dialog" onclick="openHalahot()">2 Halahots</button>
-                <div class="section-title"><span data-ui="title_shabbat">SHABBAT</span><div class="title-underline"></div></div>
+                <div class="section-title"><span data-ui="title_shabbat">SHABBAT</span><span id="shabbat-date"></span><span id="stale-note" style="display:none"></span><div class="title-underline"></div></div>
                 <div class="space-y-1">
                     <div class="row-major"><span id="label-minha_vendredi">Minha Vendredi</span><span id="sheet-minha_vendredi" class="text-xl font-bold">--:--</span></div>
                     <div class="row-major border-t border-white/10 pt-1"><span id="label-chaharit_shabbat">Shaharit</span><span id="sheet-chaharit_shabbat" class="text-xl font-bold">--:--</span></div>
@@ -505,6 +509,29 @@ async function loadAll() {
     }
 
     const pMan = sData.parasha && sData.parasha.valeur;
+    // Date du Chabbat pour lequel les horaires ont été saisis (parasha.horaires_du = AAAA-MM-JJ)
+    {
+        const hDu = (sData.parasha && sData.parasha.horaires_du || '').trim();
+        const elD = document.getElementById('shabbat-date'), elS = document.getElementById('stale-note');
+        elD.textContent = ''; elS.style.display = 'none';
+        if (/^\d{4}-\d{2}-\d{2}$/.test(hDu)) {
+            const [y, m, d] = hDu.split('-').map(Number);
+            // « Horaires du 1er et 2 janvier » : le vendredi et le samedi
+            const sat = new Date(Date.UTC(y, m - 1, d)), fri = new Date(Date.UTC(y, m - 1, d - 1));
+            const loc = LANG === 'he' ? 'he-IL' : 'fr-FR', mo = dt => dt.toLocaleDateString(loc, { month: 'long', timeZone: 'UTC' });
+            const jour = dt => (LANG !== 'he' && dt.getUTCDate() === 1) ? '1er' : String(dt.getUTCDate());
+            const sameM = fri.getUTCMonth() === sat.getUTCMonth();
+            elD.textContent = LANG === 'he'
+                ? `זמני ${fri.getUTCDate()}${sameM ? '' : ' ב' + mo(fri)} ו-${sat.getUTCDate()} ב${mo(sat)}`
+                : `Horaires du ${jour(fri)}${sameM ? '' : ' ' + mo(fri)} et ${jour(sat)} ${mo(sat)}`;
+            // Prochain Chabbat à Jérusalem (le samedi même jusqu'à 18:00, ensuite celui de la semaine suivante)
+            const pt = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Jerusalem', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', hourCycle: 'h23', weekday: 'short' }).formatToParts(new Date()).forEach(x => pt[x.type] = x.value);
+            const dow = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(pt.weekday);
+            let delta = (6 - dow + 7) % 7; if (dow === 6 && +pt.hour >= 18) delta = 7;
+            const next = new Date(Date.UTC(+pt.year, +pt.month - 1, +pt.day + delta)).toISOString().slice(0, 10);
+            if (hDu < next) { elS.textContent = LANG === 'he' ? '⏳ זמני השבת הקודמת · עדכון בקרוב' : '⏳ Horaires du Chabbat précédent · mise à jour bientôt'; elS.style.display = 'block'; }
+        }
+    }
     document.getElementById('shabbat-name').innerHTML = (pMan && pMan.trim() !== "" && pMan !== "--") ? format(tf('parasha', 'valeur', pMan)) : `<span class="f-bold">${FMT.esc(nomShabbatAuto)}</span>`;
 
     const keys = ['allumage_bougies','minha_vendredi','chaharit_shabbat','shiour_dan','shiour_saadia','shiour_haviv','shiour_guemara','minha_shabbat','arvit_motsach','chaharit_semaine','minha_semaine'];
