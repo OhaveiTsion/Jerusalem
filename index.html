@@ -56,6 +56,9 @@
     .f-bold { font-weight: 800 !important; }
     .f-red { color: #ff4d4d !important; }
 
+    #chema-bar { margin: 0 -15px; padding: 10px 14px 12px; background: rgba(255,255,255,0.10); border-top: 1px solid rgba(255,255,255,0.12); }
+    #chema-bar .chema-t { font-size: 0.85rem; font-weight: 700; color: #fff; margin-bottom: 6px; text-align: center; }
+    #chema-bar audio { width: 100%; height: 38px; display: block; }
     .iframe-container { display: none; width: calc(100% + 30px); margin-left: -15px; margin-right: -15px; margin-bottom: -15px; height: 85vh; border-radius: 0 0 16px 16px; background-color: white; border: none; }
     
     @font-face { font-family: 'Stam Sefarad'; src: url('Stam%20Sefarad%20CLM%20Medium.ttf'); }
@@ -249,6 +252,11 @@
             </div>
         </div>
 
+        <!-- Onglet Kriat haTorah : Chéma Israël lu par le Rav (au-dessus de la page des lectures) -->
+        <div id="chema-bar" style="display:none">
+            <div class="chema-t" data-ui="chema_titre">🎧 Chéma Israël, lu par le Rav Bellaïche</div>
+            <audio id="chema-audio" controls preload="none" src="Audios/Chema-Rav-Bellaiche.mp3"></audio>
+        </div>
         <iframe id="cadre-externe" class="iframe-container" src=""></iframe>
 
         <div id="footer-site" class="w-full text-center mt-auto pt-6 pb-2">
@@ -325,7 +333,7 @@ const DAYS = {
     he: ["יום ראשון", "יום שני", "יום שלישי", "יום רביעי", "יום חמישי", "יום שישי", "שבת"]
 };
 const UI = {
-    fr: { install: "📲 Ajouter à l'écran d'accueil", nav_horaires: "🕰️ Horaires", nav_maftir: "📜 Kriat haTorah", nav_tehilim: "🙏 Tehilim",
+    fr: { install: "📲 Ajouter à l'écran d'accueil", nav_horaires: "🕰️ Horaires", nav_maftir: "📜 Kriat haTorah", nav_tehilim: "🙏 Tehilim", chema_titre: "🎧 Chéma Israël, lu par le Rav Bellaïche",
           offline: "⚠️ Hors connexion : derniers horaires enregistrés", shabbat: "Shabbat", title_shabbat: "SHABBAT", title_semaine: "SEMAINE",
           close: "Fermer", sem_title: "Cours de la semaine", halahot: "2 Halahots", lang_btn: "עברית",
           iosInstall: "📲 Installer : 'Partager' puis 'Sur l'écran d'accueil'", ffInstall: "📲 Installer : menu ⋮ puis 'Installer'",
@@ -337,7 +345,7 @@ const UI = {
           ih_firefox: "1. Appuyez sur <b>⋮</b> (les 3 points)<br>2. Choisissez <b>« Installer »</b> ou <b>« Ajouter à l'écran d'accueil »</b>",
           ih_other: "Ouvrez le menu de votre navigateur (<b>⋮</b> ou <b>☰</b>) et choisissez <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer »</b>.<br><br>Si l'option n'existe pas, ouvrez ce site dans <b>Chrome</b>.",
           shavoua: "Shavoua Tov !", shabbatshalom: "Shabbat Shalom !", chabbat: "Chabbat", evening_and: (p, c) => `${p} soir et ${c} : `, evening_of: d => `${d} soir : `, motsach: "Motsaé Chabbat : " },
-    he: { install: "📲 הוספה למסך הבית", nav_horaires: "🕰️ זמנים", nav_maftir: "📜 קריאת התורה", nav_tehilim: "🙏 תהילים",
+    he: { install: "📲 הוספה למסך הבית", nav_horaires: "🕰️ זמנים", nav_maftir: "📜 קריאת התורה", nav_tehilim: "🙏 תהילים", chema_titre: "🎧 שמע ישראל, בקריאת הרב בלאיש",
           offline: "⚠️ אין חיבור: מוצגים הזמנים האחרונים שנשמרו", shabbat: "שבת", title_shabbat: "שבת", title_semaine: "ימי חול",
           close: "סגירה", sem_title: "שיעורי השבוע", halahot: "2 הלכות", lang_btn: "Français",
           iosInstall: "📲 להתקנה: «שיתוף» ואז «הוסף למסך הבית»", ffInstall: "📲 להתקנה: תפריט ⋮ ואז «התקנה»",
@@ -642,15 +650,20 @@ function afficher(choix) {
     const footer = document.getElementById('footer-site');
     if (choix === 'horaires') {
         divHoraires.style.display = 'block'; iframe.style.display = 'none'; setTimeout(fitScreen, 0);
+        document.getElementById('chema-bar').style.display = 'none'; document.getElementById('chema-audio').pause();
         if (footer) footer.style.display = 'block';
         iframe.src = "";
     } else {
         divHoraires.style.display = 'none'; iframe.style.display = 'block';
+        document.getElementById('chema-bar').style.display = choix === 'maftir' ? 'block' : 'none';
+        if (choix !== 'maftir') document.getElementById('chema-audio').pause();
         if (footer) footer.style.display = 'none';
         iframe.src = (choix === 'maftir' ? "https://ohaveitsion.github.io/Jerusalem/Lectures.html" : "https://gregysite.github.io/Tehilim/") + "?lang=" + LANG;
     }
 }
 
+
+document.getElementById('chema-audio').addEventListener('play', () => stat('Chéma écouté'), { once: true });
 
 if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
